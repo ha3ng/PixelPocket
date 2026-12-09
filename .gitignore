@@ -1,0 +1,27 @@
+# build output
+build/
+*.elf
+*.3dsx
+*.cia
+*.smdh
+*.o
+*.d
+dist/
+
+# macOS
+.DS_Store
+
+# experiments from the CIA logo investigation (kept locally, not part of the app)
+test/hello/
+cia/logo_black.bin
+tools/make_black_logo.py
+
+# emulator screenshots from development
+test/*.jpg
+test/*.png
+
+# never commit commercial ROMs
+*.gb
+*.gbc
+!test/pp*.gb
+!test/pp*.gbc
